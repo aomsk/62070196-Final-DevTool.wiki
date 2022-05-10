@@ -3,5 +3,6 @@
 ## ขั้นตอนการ Build ของ Backend
 
 # ขั้นตอนการ Deploy
+frontend และ Backend จะ Deploy ที่ Heroku โดยจะมีขั้นตอน ดังนี้
 
-frontend และ Backend จะ Deploy ที่ Heroku
+``` heroku login ```
