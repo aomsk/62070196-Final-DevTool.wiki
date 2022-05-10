@@ -3,7 +3,7 @@
 ใช้คำสั่ง npm run build
 ไฟล์ที่ Build ทั้งหมดจะอยู่ใน Folder dist
 ### ขั้นตอนการ Build ของ Backend
-
+-
 # ขั้นตอนการ Deploy
 frontend และ Backend จะ Deploy ที่ Heroku โดยจะมีขั้นตอน ดังนี้
 login account ของ Heroku
